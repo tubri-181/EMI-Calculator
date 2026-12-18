@@ -1,0 +1,139 @@
+:root {
+    font-family: system-ui, sans-serif;
+    color: #1a1a2e;
+    background: #f3f4f8;
+}
+
+body {
+    margin: 0;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.card {
+    background: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, .08);
+}
+
+h1 {
+    font-size: 1.3rem;
+    margin: 0 0 16px;
+}
+
+.field {
+    margin-bottom: 4px;
+}
+
+label {
+    display: block;
+    font-size: .85rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+input,
+select {
+    font: inherit;
+    padding: 8px 10px;
+    border: 1px solid #c5c8d6;
+    border-radius: 8px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+}
+
+input[aria-invalid="true"] {
+    border-color: #d32f2f;
+}
+
+.suffix {
+    color: #666;
+}
+
+.error {
+    color: #d32f2f;
+    font-size: .78rem;
+    min-height: 1.1em;
+    margin: 4px 0 8px;
+}
+
+.results {
+    margin-top: 12px;
+    padding: 16px;
+    background: #eef2ff;
+    border-radius: 10px;
+}
+
+.emi {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+
+.emi span {
+    font-size: .8rem;
+    color: #555;
+}
+
+.emi strong {
+    font-size: 1.7rem;
+    color: #3730a3;
+}
+
+dl {
+    margin: 0;
+    display: grid;
+    gap: 6px;
+}
+
+dl div {
+    display: flex;
+    justify-content: space-between;
+    font-size: .92rem;
+}
+
+.calculate {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 600;
+    color: #fff;
+    background: #3730a3;
+    cursor: pointer;
+}
+
+.calculate:hover {
+    background: #2f2a91;
+}
+
+dt {
+    color: #555;
+}
+
+dd {
+    margin: 0;
+    font-weight: 600;
+}
+
+.hint {
+    margin: 0;
+    color: #666;
+}
